@@ -118,7 +118,7 @@ export function Hero() {
               </div>
             </div>
             <p className="text-xs sm:text-sm text-gray-500 font-medium tracking-tight">
-              Join <span className="font-bold text-gray-900">2,500+</span> uOttawa students
+              Join <span className="font-bold text-gray-900">1,000+</span> uOttawa students
             </p>
           </div>
 
